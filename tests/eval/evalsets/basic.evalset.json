@@ -1,0 +1,55 @@
+{
+  "eval_set_id": "basic_eval",
+  "name": "User Story Refiner Evaluation Set",
+  "description": "Comprehensive evaluation set for testing the core interactive user story refinement capabilities.",
+  "eval_cases": [
+    {
+      "eval_id": "greeting_and_capabilities",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "Hello, what can you help me with?"}]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "sdlc_user_story_refiner",
+        "user_id": "eval_user_1",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "vague_user_story_refinement",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "I need a user story for adding a 'forgot password' link on the login page."}]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "sdlc_user_story_refiner",
+        "user_id": "eval_user_2",
+        "state": {}
+      }
+    },
+    {
+      "eval_id": "confirm_and_export_story",
+      "conversation": [
+        {
+          "user_content": {
+            "parts": [{"text": "The user story looks perfect. Please export it to Jira."}]
+          }
+        }
+      ],
+      "session_input": {
+        "app_name": "sdlc_user_story_refiner",
+        "user_id": "eval_user_3",
+        "state": {
+          "current_story_finalized": true,
+          "finalized_story_content": "# AC1: Password Reset Link\n**Issue Type:** User Story\n**Status:** Ready for Development\n\n## 1. Description\n**As a** registered user,\n**I want to** click a 'Forgot Password' link,\n**So that** I can securely recover my account access."
+        }
+      }
+    }
+  ]
+}
